@@ -1,1 +1,3 @@
-aa text descpiroint 
+Alice Ann (Loyal American). A Western United special investigations officer.
+
+Lives in DC. Works as a communication operaton in AI support. Wonders sometimes why AI even needs support since it’s supposed to be autonomous, but the chip quickly subdues his doubts. Likes her job, likes Western United, doesn’t question things much (“I don’t like the left, what do they care about left-handed people, it’s so easy to learn how to do things with your right hand, or be ambidextrous, they don’t need a representation, all the trouble comes from them.”) We pretty much read her stream of consciousness since it’s all being logged (until she meets the Russian that rips her chip out).
